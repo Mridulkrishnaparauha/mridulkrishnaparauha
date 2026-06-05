@@ -37,9 +37,13 @@
 ## 🌱 Current Focus:
 
 • 📊 Business Analytics
+
 • 📈 Marketing Strategy
+
 • 🤖 Generative AI Applications
+
 • 🧠 Consumer Behaviour
+
 • 🎙️ Communication & Leadership
 
 ## 💻 Tech Stack:
