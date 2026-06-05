@@ -2,7 +2,7 @@
 
 ![](https://komarev.com/ghpvc/?username=mridulkrishnaparauha&label=Profile%20Views&color=0e75b6&style=flat)
 
-## 🏆 9.74 CGPA | 🌍 International Rank 52 (ICSICO) | 🎤 National-Level Debater  | 🏫 Student Leader
+## 🏆 9.76 CGPA | 🌍 International Rank 52 (ICSICO) | 🎤 National-Level Debater  | 🏫 Student Leader
 
 🎓 BBA (Digital Marketing & AI) Student at Lovely Professional University
 
