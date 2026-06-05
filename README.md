@@ -13,6 +13,12 @@
 
 # 🚀 Currently building:
 
+<!-- Snake Game Repo View -->
+
+<div align="center">
+  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
+</div>
+
 Marketing Wednesday (Business & Marketing Analysis Series)
 
 Business Analytics Projects
@@ -21,11 +27,6 @@ AI-Powered Marketing Workflows
 
 Personal Portfolio Website
 
-<!-- Snake Game Repo View -->
-
-<div align="center">
-  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
-</div>
 
 # 🌱 Currently Learning:
 
