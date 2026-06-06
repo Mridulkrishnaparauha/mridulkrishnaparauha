@@ -17,34 +17,43 @@
 
 ## 📌 Quick Highlights
 
-🎤 Top 6 Individual Speaker among 40+ Hindi Speakers at National Debate Competition
+- 🎤 Top 6 Individual Speaker among 40+ Hindi Speakers at National Debate Competition
 
-🤝 Former Crowdfunding Intern – Muskurahat Foundation
+- 📊 Creator of a growing Business Analytics portfolio using Python 
 
-🏫 Former Literary Secretary & House Captain
+- 🤝 Former Crowdfunding Intern – Muskurahat Foundation
 
-📈 Building a professional community through content, leadership, and continuous learning
+- 🏫 Former Literary Secretary & House Captain
+
+- 📈 Building a professional community through content, leadership, and continuous learning
 
 ## 🚀 Featured Work & Initiatives
 
-📌 Marketing Wednesday – Weekly Business & Marketing Analysis Series
+- 📊 Business Analytics Portfolio – Financial & Predictive Analysis Projects
 
-📊 Business Analytics & Data Visualization Projects
+- 📌 Marketing Wednesday – Weekly Business & Strategy Breakdowns
 
-🤖 AI-Powered Marketing Workflows & Experiments
+- 🤖 AI-Powered Marketing Workflows & Productivity Experiments
+
+- 🌱 Continuously transforming academic concepts into portfolio-ready business projects
+
 
 
 ## 🌱 Current Focus:
 
-• 📊 Business Analytics
+- 📊 Business Analytics & Data Visualization
 
-• 📈 Marketing Strategy
+- 📈 Marketing Strategy & Consumer Insights
 
-• 🤖 Generative AI Applications
+- 🤖 Generative AI for Business Applications
 
-• 🧠 Consumer Behaviour
+- 🐍 Python for Business Problem Solving
 
-• 🎙️ Communication & Leadership
+- 🎙️ Communication, Leadership & Personal Branding
+
+## 🎯 Current Mission
+
+- To build a portfolio of business analytics and AI-driven projects that transform data into actionable business insights while continuously improving communication, leadership, and strategic thinking.
 
 ## 💻 Tech Stack:
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
