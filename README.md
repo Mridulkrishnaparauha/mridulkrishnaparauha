@@ -17,7 +17,7 @@
 
 ## 📌 Quick Highlights
 
-- 🎤 Top 6 Individual Speaker among 40+ Hindi Speakers at National Debate Competition
+- 🎤 Top 6 Individual Speaker among 40+ Hindi Speakers at 17th National Debate Competition at SBS Dehradun
 
 - 📊 Creator of a growing Business Analytics portfolio using Python 
 
